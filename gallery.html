@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UAE Frontline Heroes — Gallery</title>
+  <meta name="description" content="Photo gallery of UAE frontline heroes — police, civil defence, armed forces and more.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<!-- Student Banner -->
+<div class="student-banner" id="banner">
+  <strong>Mohammed Tanbour</strong>&nbsp;&nbsp;·&nbsp;&nbsp;Grade 9&nbsp;&nbsp;·&nbsp;&nbsp;Age 15&nbsp;&nbsp;·&nbsp;&nbsp;Jordanian&nbsp;&nbsp;·&nbsp;&nbsp;2026
+  <button class="banner-close" id="banner-close" aria-label="Dismiss banner">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="flag.gif" alt="UAE flag" class="nav-flag" width="30" height="20" loading="eager">
+      UAE Frontline Heroes
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="heroes.html" class="nav-link">Heroes</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="videos.html" class="nav-link">Videos</a></li>
+      <li><a href="thankyou.html" class="nav-link">Thank You</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="thankyou.html">Thank You</a></li>
+  </ul>
+</nav>
+
+<!-- Page Hero -->
+<header class="page-hero">
+  <div class="page-hero__bg" aria-hidden="true"></div>
+  <div class="page-hero__overlay" aria-hidden="true"></div>
+  <div class="page-hero__content">
+    <p class="section-label clip-reveal">Official Images</p>
+    <h1 class="clip-reveal" data-d="1">Photo <span class="gold">Gallery</span></h1>
+  </div>
+</header>
+
+<!-- Gallery Section -->
+<section class="gallery-section">
+  <div class="container">
+
+    <!-- Filter Tabs -->
+    <div class="gallery-filters fade-up" role="group" aria-label="Filter by category">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="police">Police</button>
+      <button class="filter-btn" data-filter="military">Military</button>
+      <button class="filter-btn" data-filter="civil-defence">Civil Defence</button>
+      <button class="filter-btn" data-filter="general">UAE</button>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="masonry-grid" id="masonry-grid">
+
+      <div class="masonry-item" data-category="police"
+           data-caption="Dubai Police Lamborghini Aventador — one of the world's most iconic patrol vehicles">
+        <img src="660138.jpg"
+             alt="Dubai Police Lamborghini Aventador patrol car on the road"
+             width="800" height="534" loading="lazy">
+        <div class="masonry-item__overlay">
+          <span class="masonry-item__cap">Dubai Police &mdash; Lamborghini Aventador</span>
+          <button class="masonry-item__zoom" aria-label="View full image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="masonry-item" data-category="general"
+           data-caption="Dubai Marina skyline at night — the city UAE frontline heroes protect">
+        <img src="1286151.jpg"
+             alt="Dubai Marina skyline illuminated at night with reflections on the water"
+             width="1500" height="1000" loading="lazy">
+        <div class="masonry-item__overlay">
+          <span class="masonry-item__cap">Dubai &mdash; The City They Protect</span>
+          <button class="masonry-item__zoom" aria-label="View full image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="masonry-item" data-category="civil-defence"
+           data-caption="UAE Civil Defence team — professionals trained for every emergency">
+        <img src="UAE Civil Defence.webp"
+             alt="UAE Civil Defence team group photograph in uniform"
+             width="480" height="360" loading="lazy">
+        <div class="masonry-item__overlay">
+          <span class="masonry-item__cap">UAE Civil Defence Team</span>
+          <button class="masonry-item__zoom" aria-label="View full image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="masonry-item" data-category="police"
+           data-caption="Dubai Police Chevrolet Camaro SS — part of the world-famous high-performance fleet">
+        <img src="OIP.webp"
+             alt="Dubai Police Chevrolet Camaro SS patrol vehicle"
+             width="474" height="266" loading="lazy">
+        <div class="masonry-item__overlay">
+          <span class="masonry-item__cap">Dubai Police &mdash; Camaro SS</span>
+          <button class="masonry-item__zoom" aria-label="View full image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="masonry-item" data-category="military"
+           data-caption="UAE Air Force F-16 fighter jets in precision formation — strength in the skies">
+        <img src="uae jets.webp"
+             alt="UAE Air Force F-16 Fighting Falcon jets flying in tight formation"
+             width="480" height="320" loading="lazy">
+        <div class="masonry-item__overlay">
+          <span class="masonry-item__cap">UAE Air Force &mdash; F-16 Formation</span>
+          <button class="masonry-item__zoom" aria-label="View full image">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox__backdrop" id="lb-backdrop" hidden></div>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox__body">
+    <img id="lb-img" src="" alt="">
+    <p class="lightbox__cap" id="lb-cap"></p>
+  </div>
+</div>
+<button class="lightbox__close" id="lb-close" aria-label="Close image viewer" hidden>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+</button>
+<button class="lightbox__prev" id="lb-prev" aria-label="Previous image" hidden>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="15 18 9 12 15 6"/></svg>
+</button>
+<button class="lightbox__next" id="lb-next" aria-label="Next image" hidden>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="9 18 15 12 9 6"/></svg>
+</button>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="flag.gif" alt="UAE flag" width="42" height="28">
+        <div>
+          <strong>UAE Frontline Heroes</strong>
+          <span>A student tribute project &nbsp;·&nbsp; 2026</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="videos.html">Videos</a>
+        <a href="thankyou.html">Thank You</a>
+      </nav>
+    </div>
+    <div class="footer-org-links">
+      <a href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">Dubai Police</a>
+      <a href="https://www.moi.gov.ae" target="_blank" rel="noopener">Ministry of Interior</a>
+      <a href="https://www.mod.gov.ae" target="_blank" rel="noopener">Ministry of Defence</a>
+      <a href="https://www.nationalambulance.ae" target="_blank" rel="noopener">National Ambulance</a>
+      <a href="https://www.mohap.gov.ae" target="_blank" rel="noopener">Ministry of Health</a>
+      <a href="https://www.ncema.gov.ae" target="_blank" rel="noopener">NCEMA</a>
+    </div>
+    <div class="footer-bottom">
+      <p>Created by <strong>Mohammed Tanbour</strong> &nbsp;·&nbsp; Grade 9 &nbsp;·&nbsp; Age 15 &nbsp;·&nbsp; Jordanian &nbsp;·&nbsp; 2026</p>
+      <p>All images sourced from official UAE government channels and local project files. Non-commercial student project.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UAE Frontline Heroes — Home</title>
+  <meta name="description" content="A tribute to the UAE frontline heroes who kept us safe. By Mohammed Tanbour, Grade 9, 2026.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<!-- Student Banner -->
+<div class="student-banner" id="banner">
+  <strong>Mohammed Tanbour</strong>&nbsp;&nbsp;·&nbsp;&nbsp;Grade 9&nbsp;&nbsp;·&nbsp;&nbsp;Age 15&nbsp;&nbsp;·&nbsp;&nbsp;Jordanian&nbsp;&nbsp;·&nbsp;&nbsp;2026
+  <button class="banner-close" id="banner-close" aria-label="Dismiss banner">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="flag.gif" alt="UAE flag" class="nav-flag" width="30" height="20" loading="eager">
+      UAE Frontline Heroes
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="heroes.html" class="nav-link">Heroes</a></li>
+      <li><a href="videos.html" class="nav-link">Videos</a></li>
+      <li><a href="thankyou.html" class="nav-link">Thank You</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="thankyou.html">Thank You</a></li>
+  </ul>
+</nav>
+
+<!-- Home Hero -->
+<section class="home-hero" id="home">
+  <div class="home-hero__bg" aria-hidden="true"></div>
+  <div class="home-hero__overlay" aria-hidden="true"></div>
+  <div class="home-hero__content">
+    <div class="home-hero__text">
+      <p class="home-hero__eyebrow">A Student Tribute &nbsp;·&nbsp; 2026</p>
+      <h1 class="home-hero__title glow-text" id="typed-title"></h1>
+      <p class="home-hero__subtitle">
+        Every safe morning, every crisis averted, every life saved — these are the gifts
+        of the men and women who wear their duty with pride. This is their story.
+      </p>
+      <div class="home-hero__actions">
+        <a href="heroes.html" class="btn-solid">
+          Meet the Heroes
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="videos.html" class="btn-outline">
+          Watch Videos
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-cue__line"></div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<section class="stats-bar" aria-label="UAE frontline statistics">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stat-item fade-up">
+        <div>
+          <span class="stat-num" data-count="100000">0</span><span class="stat-suf">+</span>
+        </div>
+        <div class="stat-lbl">Frontline Personnel</div>
+      </div>
+      <div class="stat-item fade-up" data-d="1">
+        <div>
+          <span class="stat-num" data-count="52">0</span><span class="stat-suf">&thinsp;yrs</span>
+        </div>
+        <div class="stat-lbl">Of Service Since 1971</div>
+      </div>
+      <div class="stat-item fade-up" data-d="2">
+        <div>
+          <span class="stat-num" data-count="7">0</span>
+        </div>
+        <div class="stat-lbl">Emirates Protected</div>
+      </div>
+      <div class="stat-item fade-up" data-d="3">
+        <div>
+          <span class="stat-num" data-count="24">0</span><span class="stat-suf">/7</span>
+        </div>
+        <div class="stat-lbl">Always On Duty</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Category Cards -->
+<section class="cat-section" id="categories">
+  <div class="container">
+    <p class="section-label fade-up">The Six Forces</p>
+    <h2 class="section-title fade-up" data-d="1">
+      Six Categories of<br><span class="gold">Courage and Service</span>
+    </h2>
+    <p class="section-lead fade-up" data-d="2">
+      From the roads to the skies, from emergency rooms to disaster zones — UAE heroes serve in every form.
+    </p>
+    <div class="cat-grid">
+
+      <a class="cat-card fade-up" href="heroes.html#police" style="--img: url('660138.jpg')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 2l8 3v7c0 5-3.5 9.5-8 11C7.5 21.5 4 17 4 12V5l8-3z"/></svg>
+          </div>
+          <h3>UAE Police</h3>
+          <p>Guardians of law, order and safety across all seven emirates.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+      <a class="cat-card fade-up" data-d="1" href="heroes.html#civil-defence" style="--img: url('UAE Civil Defence.webp')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 2c0 0 5 5.5 5 9.5a5 5 0 01-10 0C7 7.5 12 2 12 2z"/><line x1="12" y1="14" x2="12" y2="17"/></svg>
+          </div>
+          <h3>Civil Defence</h3>
+          <p>First responders to fires, floods and every disaster the UAE faces.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+      <a class="cat-card fade-up" data-d="2" href="heroes.html#military" style="--img: url('uae jets.webp')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Armed Forces &amp; Navy</h3>
+          <p>Defending UAE sovereignty by land, sea and sky.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+      <a class="cat-card fade-up" href="heroes.html#paramedics" style="--img: url('pexels-djimmer-koster-909614619-31025877.jpg')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          </div>
+          <h3>Paramedics</h3>
+          <p>Racing against time to deliver emergency care at the scene.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+      <a class="cat-card fade-up" data-d="1" href="heroes.html#doctors" style="--img: url('hostpital 2.webp')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <h3>Doctors &amp; Nurses</h3>
+          <p>Healing hands that work through long nights to restore life and hope.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+      <a class="cat-card fade-up" data-d="2" href="heroes.html#crisis" style="--img: url('pexels-beingsanshots-35791379.jpg')">
+        <div class="cat-card__bg"></div>
+        <div class="cat-card__overlay"></div>
+        <div class="cat-card__body">
+          <div class="cat-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Crisis &amp; Rescue Teams</h3>
+          <p>Coordinating relief when the situation is at its most critical.</p>
+          <span class="cat-card__arrow">Explore <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- Quick Links -->
+<section class="quick-links">
+  <div class="container">
+    <p class="section-label fade-up">Explore the Site</p>
+    <h2 class="section-title fade-up" data-d="1">There Is More to <span class="gold">Discover</span></h2>
+    <div class="quick-links__grid">
+
+      <a class="quick-card fade-up" href="heroes.html">
+        <div class="quick-card__num">01</div>
+        <h3>The Six Heroes</h3>
+        <p>Deep-dive profiles of each frontline category — their role, their sacrifice, their story.</p>
+        <span>Read their stories <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+      <a class="quick-card fade-up" data-d="1" href="videos.html">
+        <div class="quick-card__num">02</div>
+        <h3>Official Videos</h3>
+        <p>Watch official UAE government footage from Dubai Police, Abu Dhabi Police and more.</p>
+        <span>Watch now <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+      <a class="quick-card fade-up" data-d="2" href="thankyou.html">
+        <div class="quick-card__num">03</div>
+        <h3>A Personal Thank You</h3>
+        <p>A heartfelt message from the student behind this project to every UAE frontline hero.</p>
+        <span>Read the letter <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="flag.gif" alt="UAE flag" width="42" height="28">
+        <div>
+          <strong>UAE Frontline Heroes</strong>
+          <span>A student tribute project &nbsp;·&nbsp; 2026</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="videos.html">Videos</a>
+        <a href="thankyou.html">Thank You</a>
+      </nav>
+    </div>
+    <div class="footer-org-links">
+      <a href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">Dubai Police</a>
+      <a href="https://www.moi.gov.ae" target="_blank" rel="noopener">Ministry of Interior</a>
+      <a href="https://www.mod.gov.ae" target="_blank" rel="noopener">Ministry of Defence</a>
+      <a href="https://www.nationalambulance.ae" target="_blank" rel="noopener">National Ambulance</a>
+      <a href="https://www.mohap.gov.ae" target="_blank" rel="noopener">Ministry of Health</a>
+      <a href="https://www.ncema.gov.ae" target="_blank" rel="noopener">NCEMA</a>
+    </div>
+    <div class="footer-bottom">
+      <p>Created by <strong>Mohammed Tanbour</strong> &nbsp;·&nbsp; Grade 9 &nbsp;·&nbsp; Age 15 &nbsp;·&nbsp; Jordanian &nbsp;·&nbsp; 2026</p>
+      <p>All images sourced from official UAE government channels and local project files. Non-commercial student project.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

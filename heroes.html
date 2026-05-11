@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UAE Frontline Heroes — The Heroes</title>
+  <meta name="description" content="Six categories of UAE frontline heroes — police, civil defence, armed forces, paramedics, doctors and crisis teams.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<!-- Student Banner -->
+<div class="student-banner" id="banner">
+  <strong>Mohammed Tanbour</strong>&nbsp;&nbsp;·&nbsp;&nbsp;Grade 9&nbsp;&nbsp;·&nbsp;&nbsp;Age 15&nbsp;&nbsp;·&nbsp;&nbsp;Jordanian&nbsp;&nbsp;·&nbsp;&nbsp;2026
+  <button class="banner-close" id="banner-close" aria-label="Dismiss banner">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="flag.gif" alt="UAE flag" class="nav-flag" width="30" height="20" loading="eager">
+      UAE Frontline Heroes
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="heroes.html" class="nav-link">Heroes</a></li>
+      <li><a href="videos.html" class="nav-link">Videos</a></li>
+      <li><a href="thankyou.html" class="nav-link">Thank You</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="thankyou.html">Thank You</a></li>
+  </ul>
+</nav>
+
+<!-- Page Hero -->
+<header class="page-hero">
+  <div class="page-hero__bg" aria-hidden="true"></div>
+  <div class="page-hero__overlay" aria-hidden="true"></div>
+  <div class="page-hero__content">
+    <p class="section-label clip-reveal">The Six Categories</p>
+    <h1 class="clip-reveal" data-d="1">Those Who Serve,<br><span class="gold">Those We Remember</span></h1>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════
+     STAGE 1 — POLICE
+═══════════════════════════════ -->
+<section class="hero-stage" id="police" style="--accent-color: var(--gold)">
+  <div class="hero-stage__bg" style="background-image: url('660138.jpg');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">01</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 2l8 3v7c0 5-3.5 9.5-8 11C7.5 21.5 4 17 4 12V5l8-3z"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 01 &nbsp;/&nbsp; Police</span>
+      </div>
+      <h2>UAE Police &mdash;<br><span class="gold">Guardians of the Nation</span></h2>
+      <p>
+        From the gleaming towers of Dubai to the quietest roads of Fujairah, UAE Police officers
+        are the constant watchful presence that allows millions of people to go about their days
+        safely. They respond to accidents, investigate crimes, manage traffic, and stand ready
+        every single hour of every year.
+      </p>
+      <p>
+        What strikes me most is that these officers leave their own families every shift to protect
+        the families of strangers. That is not just a job. That is a calling. I want them to know
+        that every person who feels safe walking the streets of the UAE owes something to the
+        officers who made that possible.
+      </p>
+      <a class="stage-link" href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">
+        Dubai Police Official Site
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-stack">
+        <div class="img-card img-card--main">
+          <img src="660138.jpg" alt="Dubai Police Lamborghini Aventador patrol car" width="520" height="320" loading="lazy">
+        </div>
+        <div class="img-card img-card--secondary">
+          <img src="OIP.webp" alt="Dubai Police Chevrolet Camaro patrol vehicle" width="360" height="240" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent"></div>
+</section>
+
+<div class="stage-divider"></div>
+
+<!-- ═══════════════════════════════
+     STAGE 2 — CIVIL DEFENCE
+═══════════════════════════════ -->
+<section class="hero-stage reverse" id="civil-defence" style="--accent-color: var(--red)">
+  <div class="hero-stage__bg" style="background-image: url('UAE Civil Defence.webp');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">02</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 2c0 0 5 5.5 5 9.5a5 5 0 01-10 0C7 7.5 12 2 12 2z"/><line x1="12" y1="14" x2="12" y2="17"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 02 &nbsp;/&nbsp; Civil Defence</span>
+      </div>
+      <h2>Civil Defence &mdash;<br><span class="gold">Into the Flames</span></h2>
+      <p>
+        When everyone else runs out of a burning building, UAE Civil Defence firefighters run in.
+        They face extreme temperatures, toxic smoke, and unstable structures — not out of
+        recklessness, but out of an unshakeable commitment to saving every life within reach.
+      </p>
+      <p>
+        Civil Defence teams also handle chemical hazards, rescue operations, and disaster
+        preparedness across the UAE. They train constantly so that when the moment comes — and
+        the UAE's rapid growth means it does come — they are ready. I have seen photographs of
+        firefighters smiling in front of their engines. That smile, after everything they face,
+        says everything.
+      </p>
+      <a class="stage-link" href="https://www.moi.gov.ae/en/sectors/civildefence.aspx" target="_blank" rel="noopener">
+        UAE Civil Defence Official
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-single">
+        <img src="UAE Civil Defence.webp" alt="UAE Civil Defence team standing together in uniform" width="600" height="480" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent" style="left:auto;right:0;"></div>
+</section>
+
+<div class="stage-divider"></div>
+
+<!-- ═══════════════════════════════
+     STAGE 3 — ARMED FORCES
+═══════════════════════════════ -->
+<section class="hero-stage" id="military" style="--accent-color: var(--green)">
+  <div class="hero-stage__bg" style="background-image: url('uae jets.webp');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">03</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 03 &nbsp;/&nbsp; Armed Forces</span>
+      </div>
+      <h2>Armed Forces &amp; Navy &mdash;<br><span class="gold">Defenders of Sky and Sea</span></h2>
+      <p>
+        The UAE Armed Forces stand as one of the most modern and capable defence forces in the
+        region. Whether it is F-16 jets flying in precision formation overhead, naval vessels
+        patrolling Gulf waters, or ground forces maintaining readiness in the desert heat —
+        these men and women are the guarantee that UAE's decades of peaceful prosperity continue.
+      </p>
+      <p>
+        It is easy to take peace for granted. These soldiers, sailors and airmen are the reason
+        we can. They sacrifice time with their families, personal comfort, and sometimes their
+        lives, so that the rest of us never have to find out what conflict looks like from
+        the inside.
+      </p>
+      <a class="stage-link" href="https://www.mod.gov.ae" target="_blank" rel="noopener">
+        UAE Ministry of Defence
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-stack">
+        <div class="img-card img-card--main">
+          <img src="ministry of defnce.webp" alt="UAE Ministry of Defence building" width="520" height="320" loading="lazy">
+        </div>
+        <div class="img-card img-card--secondary">
+          <img src="uae jets.webp" alt="UAE Air Force F-16 fighter jets in formation" width="360" height="240" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent"></div>
+</section>
+
+<div class="stage-divider"></div>
+
+<!-- ═══════════════════════════════
+     STAGE 4 — PARAMEDICS
+═══════════════════════════════ -->
+<section class="hero-stage reverse" id="paramedics" style="--accent-color: var(--red)">
+  <div class="hero-stage__bg" style="background-image: url('pexels-djimmer-koster-909614619-31025877.jpg');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">04</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 04 &nbsp;/&nbsp; Paramedics</span>
+      </div>
+      <h2>Paramedics &mdash;<br><span class="gold">First on Scene</span></h2>
+      <p>
+        In an emergency, the first few minutes are everything. UAE paramedics under National
+        Ambulance are trained to international standards — delivering critical care on-site,
+        whether at a road accident, cardiac event, or mass-casualty incident. They are calm
+        when everyone else is panicking.
+      </p>
+      <p>
+        They arrive when someone is at their most frightened and vulnerable, and bring
+        expertise and genuine care exactly when it matters most.
+      </p>
+      <a class="stage-link" href="https://www.nationalambulance.ae" target="_blank" rel="noopener">
+        National Ambulance UAE
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-single">
+        <img src="hostpital.webp" alt="UAE hospital — Hamdan Bin Rashid Cancer Hospital Dubai" width="600" height="480" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent" style="left:auto;right:0;"></div>
+</section>
+
+<div class="stage-divider"></div>
+
+<!-- ═══════════════════════════════
+     STAGE 5 — DOCTORS & NURSES
+═══════════════════════════════ -->
+<section class="hero-stage" id="doctors" style="--accent-color: var(--green)">
+  <div class="hero-stage__bg" style="background-image: url('hostpital 2.webp');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">05</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 05 &nbsp;/&nbsp; Medical</span>
+      </div>
+      <h2>Doctors &amp; Nurses &mdash;<br><span class="gold">Healing Every Day</span></h2>
+      <p>
+        Behind every life saved in a UAE hospital is a doctor, nurse or health worker who gave
+        more than their job required. During COVID-19, UAE health teams worked extraordinary
+        hours and still delivered some of the world's best outcomes. UAE's Ministry of Health
+        represents a standard of care people travel from across the world to receive.
+      </p>
+      <p>
+        Nurses carry something rarely talked about: the emotional weight of witnessing pain
+        every day and still showing up the next morning with full attention for every patient.
+      </p>
+      <a class="stage-link" href="https://www.mohap.gov.ae" target="_blank" rel="noopener">
+        UAE Ministry of Health
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-stack">
+        <div class="img-card img-card--main">
+          <img src="hostpital.webp" alt="Hamdan Bin Rashid Cancer Hospital — Dubai Health" width="520" height="320" loading="lazy">
+        </div>
+        <div class="img-card img-card--secondary">
+          <img src="hostpital 2.webp" alt="UAE hospital medical facility" width="360" height="240" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent"></div>
+</section>
+
+<div class="stage-divider"></div>
+
+<!-- ═══════════════════════════════
+     STAGE 6 — CRISIS & RESCUE
+═══════════════════════════════ -->
+<section class="hero-stage reverse" id="crisis" style="--accent-color: var(--gold)">
+  <div class="hero-stage__bg" style="background-image: url('pexels-beingsanshots-35791379.jpg');" aria-hidden="true"></div>
+  <div class="hero-stage__overlay" aria-hidden="true"></div>
+  <div class="hero-stage__counter" aria-hidden="true">06</div>
+  <div class="hero-stage__inner">
+
+    <div class="hero-stage__text fade-up">
+      <div class="stage-cat">
+        <div class="stage-cat__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <span class="stage-cat__label">Category 06 &nbsp;/&nbsp; Crisis &amp; Rescue</span>
+      </div>
+      <h2>Crisis &amp; Rescue Teams &mdash;<br><span class="gold">Calm in the Storm</span></h2>
+      <p>
+        NCEMA coordinates the UAE's full national response when emergencies go beyond any
+        single service — natural disasters, industrial accidents, pandemics. They ensure
+        police, firefighters, paramedics and the military all work together seamlessly.
+      </p>
+      <p>
+        These are the people behind the scenes of every major crisis. They are the
+        architecture that holds the entire emergency system together — and that invisible
+        coordination is itself an act of heroism.
+      </p>
+      <a class="stage-link" href="https://www.ncema.gov.ae" target="_blank" rel="noopener">
+        NCEMA Official Site
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stage__imgs fade-up" data-d="2">
+      <div class="img-single">
+        <img src="pexels-anthony-c-2148370086-36777785.jpg" alt="Emirates aircraft — UAE's lifeline connecting the world" width="600" height="480" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+  <div class="stage-accent" style="left:auto;right:0;"></div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="flag.gif" alt="UAE flag" width="42" height="28">
+        <div>
+          <strong>UAE Frontline Heroes</strong>
+          <span>A student tribute project &nbsp;·&nbsp; 2026</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="videos.html">Videos</a>
+        <a href="thankyou.html">Thank You</a>
+      </nav>
+    </div>
+    <div class="footer-org-links">
+      <a href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">Dubai Police</a>
+      <a href="https://www.moi.gov.ae" target="_blank" rel="noopener">Ministry of Interior</a>
+      <a href="https://www.mod.gov.ae" target="_blank" rel="noopener">Ministry of Defence</a>
+      <a href="https://www.nationalambulance.ae" target="_blank" rel="noopener">National Ambulance</a>
+      <a href="https://www.mohap.gov.ae" target="_blank" rel="noopener">Ministry of Health</a>
+      <a href="https://www.ncema.gov.ae" target="_blank" rel="noopener">NCEMA</a>
+    </div>
+    <div class="footer-bottom">
+      <p>Created by <strong>Mohammed Tanbour</strong> &nbsp;·&nbsp; Grade 9 &nbsp;·&nbsp; Age 15 &nbsp;·&nbsp; Jordanian &nbsp;·&nbsp; 2026</p>
+      <p>All images sourced from official UAE government channels and local project files. Non-commercial student project.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

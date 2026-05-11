@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UAE Frontline Heroes — Thank You</title>
+  <meta name="description" content="A heartfelt thank you to the UAE frontline heroes from Mohammed Tanbour, Grade 9.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div class="spotlight" id="spotlight"></div>
+
+<!-- Student Banner -->
+<div class="student-banner" id="banner">
+  <strong>Mohammed Tanbour</strong>&nbsp;&nbsp;·&nbsp;&nbsp;Grade 9&nbsp;&nbsp;·&nbsp;&nbsp;Age 15&nbsp;&nbsp;·&nbsp;&nbsp;Jordanian&nbsp;&nbsp;·&nbsp;&nbsp;2026
+  <button class="banner-close" id="banner-close" aria-label="Dismiss banner">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="flag.gif" alt="UAE flag" class="nav-flag" width="30" height="20" loading="eager">
+      UAE Frontline Heroes
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="heroes.html" class="nav-link">Heroes</a></li>
+      <li><a href="videos.html" class="nav-link">Videos</a></li>
+      <li><a href="thankyou.html" class="nav-link">Thank You</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="heroes.html">Heroes</a></li>
+    <li><a href="videos.html">Videos</a></li>
+    <li><a href="thankyou.html">Thank You</a></li>
+  </ul>
+</nav>
+
+<!-- Thank You Hero -->
+<section class="thankyou-hero">
+  <div class="thankyou-hero__bg" aria-hidden="true"></div>
+  <div class="thankyou-hero__overlay" aria-hidden="true"></div>
+  <div class="thankyou-hero__content">
+
+    <div class="thankyou-flag fade-up">
+      <img src="flag.gif" alt="Flag of the United Arab Emirates" width="480" height="320" loading="eager">
+    </div>
+
+    <h1 class="thankyou-hero__title fade-up" data-d="1">
+      Thank You,<br>
+      <span class="gold glow-text">UAE Heroes</span>
+    </h1>
+
+    <p class="thankyou-arabic fade-up" data-d="2">شكراً من القلب</p>
+
+    <p class="thankyou-text fade-up" data-d="3">
+      Behind every peaceful evening, every child who arrives at school safely,
+      every family that sleeps without fear &mdash; there is someone in uniform who
+      made that possible. None of it happens by accident.
+    </p>
+
+    <p class="thankyou-text fade-up" data-d="3">
+      I am 15, Jordanian, and the UAE has been home to me. To every police officer,
+      firefighter, soldier, paramedic and doctor who serves here &mdash; this site is for you.
+      You protect everyone who lives within your care. That means everything.
+    </p>
+
+    <div class="thankyou-sig fade-up" data-d="4">
+      <strong>Mohammed Tanbour</strong>
+      <span>Grade 9 &nbsp;·&nbsp; Age 15 &nbsp;·&nbsp; Jordanian</span>
+      <span>UAE Frontline Heroes &nbsp;·&nbsp; 2026</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact / Official Resources Section -->
+<section class="contact-section">
+  <div class="container">
+    <p class="section-label fade-up">Official Resources</p>
+    <h2 class="section-title fade-up" data-d="1">Reach the <span class="gold">UAE Heroes</span></h2>
+    <p class="section-lead fade-up" data-d="2">
+      These official channels connect you directly to the services that keep the UAE and everyone
+      in it safe around the clock.
+    </p>
+    <div class="contact-grid">
+
+      <div class="contact-card fade-up">
+        <div class="contact-card__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 2l8 3v7c0 5-3.5 9.5-8 11C7.5 21.5 4 17 4 12V5l8-3z"/></svg>
+        </div>
+        <h3>UAE Police</h3>
+        <p>Emergency line 999. Dubai Police, Abu Dhabi Police and all emirate forces are available around the clock, every day of the year.</p>
+        <a href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">
+          dubaipolice.gov.ae
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="contact-card fade-up" data-d="1">
+        <div class="contact-card__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 2c0 0 5 5.5 5 9.5a5 5 0 01-10 0C7 7.5 12 2 12 2z"/><line x1="12" y1="14" x2="12" y2="17"/></svg>
+        </div>
+        <h3>Civil Defence</h3>
+        <p>Emergency line 997. Fires, hazardous materials, floods and search and rescue — Civil Defence responds 24 hours a day.</p>
+        <a href="https://www.moi.gov.ae" target="_blank" rel="noopener">
+          moi.gov.ae
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="contact-card fade-up" data-d="2">
+        <div class="contact-card__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        </div>
+        <h3>Medical Emergency</h3>
+        <p>Emergency line 998. National Ambulance and UAE hospitals provide world-class emergency medical care for everyone.</p>
+        <a href="https://www.nationalambulance.ae" target="_blank" rel="noopener">
+          nationalambulance.ae
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="flag.gif" alt="UAE flag" width="42" height="28">
+        <div>
+          <strong>UAE Frontline Heroes</strong>
+          <span>A student tribute project &nbsp;·&nbsp; 2026</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="heroes.html">Heroes</a>
+        <a href="videos.html">Videos</a>
+        <a href="thankyou.html">Thank You</a>
+      </nav>
+    </div>
+    <div class="footer-org-links">
+      <a href="https://www.dubaipolice.gov.ae" target="_blank" rel="noopener">Dubai Police</a>
+      <a href="https://www.moi.gov.ae" target="_blank" rel="noopener">Ministry of Interior</a>
+      <a href="https://www.mod.gov.ae" target="_blank" rel="noopener">Ministry of Defence</a>
+      <a href="https://www.nationalambulance.ae" target="_blank" rel="noopener">National Ambulance</a>
+      <a href="https://www.mohap.gov.ae" target="_blank" rel="noopener">Ministry of Health</a>
+      <a href="https://www.ncema.gov.ae" target="_blank" rel="noopener">NCEMA</a>
+    </div>
+    <div class="footer-bottom">
+      <p>Created by <strong>Mohammed Tanbour</strong> &nbsp;·&nbsp; Grade 9 &nbsp;·&nbsp; Age 15 &nbsp;·&nbsp; Jordanian &nbsp;·&nbsp; 2026</p>
+      <p>Non-commercial student tribute project. All official names and logos belong to their respective organisations.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
